@@ -33,7 +33,7 @@ class ScoreboardDetail extends Component
     public function boot(
         VneduFileRepositoryInterface $vneduFileRepos,
         ScoreboardRepositoryInterface $scoreboardRepos,
-        SemesterRepositoryInterface $semesterRepos,
+        SemesterRepositoryInterface $semesterRepos
     ) {
         $this->vneduFileRepos = $vneduFileRepos;
         $this->scoreboardRepos = $scoreboardRepos;
@@ -73,7 +73,9 @@ class ScoreboardDetail extends Component
     public function render()
     {
         $vnedu_sheets = $this->vnedu_file->vnedu_sheets;
-        $scoreboards = $this->semester->records->where('class_id', $this->vnedu_file->class_id)->sortBy('student.index');
+        $scoreboards = $this->semester->records->where('class_id', $this->vnedu_file->class_id)
+                            ->where('department_id', $this->vnedu_file->class->school->department->id)
+                            ->sortBy('student.index');
 
         return view('admin.sections.scoreboard.livewire.scoreboard-detail')->with([
             'vnedu_sheets' => $vnedu_sheets,

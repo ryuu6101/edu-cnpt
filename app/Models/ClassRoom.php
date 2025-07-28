@@ -40,7 +40,7 @@ class ClassRoom extends Model
     }
 
     public function scoreboards() {
-        return $this->hasMany(Scoreboards::class, 'class_id');
+        return $this->hasMany(Scoreboard::class, 'class_id');
     }
 
     public function error_students() {
