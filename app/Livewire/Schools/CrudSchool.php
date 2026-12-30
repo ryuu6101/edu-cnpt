@@ -97,7 +97,10 @@ class CrudSchool extends Component
     }
 
     public function delete() {
-        $this->school->delete();
+        $this->school->scoreboards->forceDelete();
+        $this->school->students->forceDelete();
+        $this->school->classes->forceDelete();
+        $this->school->forceDelete();
         $this->reset('school');
         $this->postCrud('Đã xóa trường học');
     }

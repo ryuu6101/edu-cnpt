@@ -10,14 +10,14 @@
             </div>
 
             <div class="card-body">
-                <div class="row">
+                {{-- <div class="row">
                     <div class="col text-right">
                         <button type="button" class="btn btn-sm btn-success" data-toggle="modal" data-target="#crudClassModal">
                             <i class="icon-plus3 mr-2"></i>
                             Thêm mới
                         </button>
                     </div>
-                </div>
+                </div> --}}
 
                 <div class="row">
                     <div class="col">

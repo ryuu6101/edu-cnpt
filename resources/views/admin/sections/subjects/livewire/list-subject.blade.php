@@ -44,7 +44,7 @@
                                     <tr>
                                         <th scope="col" class="text-center">STT</th>
                                         <th scope="col" class="text-center">Môn học</th>
-                                        <th scope="col" class="text-center">Tên Excel</th>
+                                        <th scope="col" class="text-center">Tên môn học (Vnedu)</th>
                                         <th scope="col" class="text-center"></th>
                                     </tr>
                                 </thead>

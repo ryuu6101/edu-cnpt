@@ -43,7 +43,7 @@
                     <div class="row mb-3">
                         <label class="col-sm-4 col-form-label">Tên môn học:</label>
                         <div class="col-sm-8">
-                            <input type="text" class="form-control shadow-none" wire:model.blur="name">
+                            <input type="text" class="form-control shadow-none" wire:model.blur="name" readonly>
                             @error('name')
                             <span class="text-danger">{{ $message }}</span>
                             @else
@@ -54,7 +54,7 @@
                         </div>
                     </div>
                     <div class="row mb-3">
-                        <label class="col-sm-4 col-form-label">Tên Excel:</label>
+                        <label class="col-sm-4 col-form-label">Tên môn học (Vnedu):</label>
                         <div class="col-sm-8">
                             <select class="custom-select" wire:model.blur="vnedu_subject_id">
                                 <option value=null hidden></option>
@@ -68,7 +68,7 @@
                             <span class="text-danger">{{ $message }}</span>
                             @else
                             <span class="text-danger" style="font-size: .8rem">
-                                (*) Chọn tên Excel để liên kết với môn học này
+                                (*) Chọn tên môn học từ file vnedu để liên kết với môn học này
                             </span>
                             @enderror
                         </div>

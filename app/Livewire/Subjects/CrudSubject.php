@@ -113,7 +113,7 @@ class CrudSubject extends Component
     }
 
     public function delete() {
-        $this->subject->delete();
+        $this->subject->forceDelete();
         $this->reset('subject');
         $this->postCrud('Đã xóa môn học');
     }

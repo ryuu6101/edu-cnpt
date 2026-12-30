@@ -28,6 +28,14 @@ class ListVneduFile extends Component
         $this->params = $params;
     }
 
+    public function delete($id) {
+        $this->vneduFileRepos->find($id)->forceDelete();
+        $this->dispatch('show-message', 
+            type: 'success', 
+            message: 'Đã xóa bảng điểm',
+        );
+    }
+
     public function render()
     {
         $vnedu_files = $this->vneduFileRepos->filter($this->params, $this->paginate, 'desc');

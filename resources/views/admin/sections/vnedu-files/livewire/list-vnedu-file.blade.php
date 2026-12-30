@@ -61,6 +61,11 @@
                                             class="badge badge-primary">
                                                 <i class="icon-eye"></i>
                                             </a>
+                                            <span class="badge badge-danger cursor-pointer" 
+                                            wire:click="delete({{ $vnedu_file->id }})" 
+                                            wire:confirm="Bạn có muốn xóa {{ $vnedu_file->file_name ?? 'bảng điểm' }}?">
+                                                <i class="icon-trash"></i>
+                                            </span>
                                         </td>
                                     </tr>
                                     @endforeach

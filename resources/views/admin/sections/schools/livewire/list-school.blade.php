@@ -18,12 +18,12 @@
                             @endfor
                         </select>
                     </div>
-                    <div class="col text-right">
+                    {{-- <div class="col text-right">
                         <button type="button" class="btn btn-sm btn-success" data-toggle="modal" data-target="#crudSchoolModal">
                             <i class="icon-plus3 mr-2"></i>
                             Thêm mới
                         </button>
-                    </div>
+                    </div> --}}
                 </div>
 
                 <div class="row">

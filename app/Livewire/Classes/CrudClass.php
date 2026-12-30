@@ -94,7 +94,9 @@ class CrudClass extends Component
     }
 
     public function delete() {
-        $this->class->delete();
+        $this->class->scoreboards->forceDelete();
+        $this->class->students->forceDelete();
+        $this->class->forceDelete();
         $this->reset('class');
         $this->postCrud('Đã xóa lớp học');
     }
